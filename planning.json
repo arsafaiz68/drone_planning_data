@@ -1,11 +1,11 @@
 {
   "app": "drone-deployment-management-dashboard",
   "namespace": "drone_management_planning_v1",
-  "exportedAt": "2026-11-30T06:09:36.744Z",
+  "exportedAt": "2026-11-30T06:09:45.903Z",
   "data": {
     "version": 1,
     "createdAt": "2026-11-16T01:25:28.271Z",
-    "updatedAt": "2026-11-30T06:09:34.527Z",
+    "updatedAt": "2026-11-30T06:09:42.546Z",
     "deploymentPlans": [
       {
         "id": "plan_28686c4b29e14527",
@@ -1784,6 +1784,132 @@
         "history": [
           {
             "at": "2026-11-30T06:09:34.526Z",
+            "action": "created",
+            "detail": "Rencana dibuat"
+          }
+        ]
+      },
+      {
+        "name": "Penempatan Stasiun Medan",
+        "locationId": "loc_form-responses-1_r30_0nki1c7",
+        "locationNameSnapshot": "Stasiun Medan",
+        "unitKerjaSnapshot": "Balai Teknik Perkeretaapian Kelas I Medan",
+        "schedule": {
+          "startDate": "",
+          "endDate": "",
+          "startTime": "",
+          "endTime": ""
+        },
+        "shiftPattern": "06:00-18:00 (Satu Shift) + Kondisional Lapangan",
+        "priority": "Sedang",
+        "status": "Draft",
+        "notes": "",
+        "team": {
+          "teamName": "Tim Stasiun Medan",
+          "primaryPilotId": "loc_form-responses-1_r30_0nki1c7::pilot1",
+          "secondPilotId": "loc_form-responses-1_r30_0nki1c7::pilot2",
+          "vo1Id": "loc_form-responses-1_r30_0nki1c7::vo1",
+          "vo2Id": "loc_form-responses-1_r30_0nki1c7::vo2",
+          "drones": [
+            {
+              "poolId": "loc_form-responses-1_r30_0nki1c7",
+              "typeLabel": "DJI Mini 4 Pro",
+              "quantity": 2
+            }
+          ]
+        },
+        "teamTemplateId": "loc_form-responses-1_r30_0nki1c7::team",
+        "id": "plan_79244c6d43e64352",
+        "createdAt": "2026-11-30T06:09:37.422Z",
+        "updatedAt": "2026-11-30T06:09:37.422Z",
+        "version": 1,
+        "history": [
+          {
+            "at": "2026-11-30T06:09:37.422Z",
+            "action": "created",
+            "detail": "Rencana dibuat"
+          }
+        ]
+      },
+      {
+        "name": "Penempatan Terminal Tipe A. Amplas",
+        "locationId": "loc_form-responses-1_r31_0knixwd",
+        "locationNameSnapshot": "Terminal Tipe A. Amplas",
+        "unitKerjaSnapshot": "Balai Pengelola Transportasi Darat Kelas II Sumatera Utara",
+        "schedule": {
+          "startDate": "",
+          "endDate": "",
+          "startTime": "",
+          "endTime": ""
+        },
+        "shiftPattern": "Tim A 06.00-14.00 ; Tim B 14.00-22.00; Tim c 22.00-06.00",
+        "priority": "Sedang",
+        "status": "Draft",
+        "notes": "",
+        "team": {
+          "teamName": "Tim Terminal Tipe A. Amplas",
+          "primaryPilotId": "loc_form-responses-1_r31_0knixwd::pilot1",
+          "secondPilotId": "loc_form-responses-1_r31_0knixwd::pilot2",
+          "vo1Id": "loc_form-responses-1_r31_0knixwd::vo1",
+          "vo2Id": "loc_form-responses-1_r31_0knixwd::vo2",
+          "drones": [
+            {
+              "poolId": "loc_form-responses-1_r31_0knixwd",
+              "typeLabel": "DJI MAVIC 3 PRO",
+              "quantity": 2
+            }
+          ]
+        },
+        "teamTemplateId": "loc_form-responses-1_r31_0knixwd::team",
+        "id": "plan_ae3a3b7054a746b2",
+        "createdAt": "2026-11-30T06:09:39.785Z",
+        "updatedAt": "2026-11-30T06:09:39.785Z",
+        "version": 1,
+        "history": [
+          {
+            "at": "2026-11-30T06:09:39.785Z",
+            "action": "created",
+            "detail": "Rencana dibuat"
+          }
+        ]
+      },
+      {
+        "name": "Penempatan Pelabuhan Sanur",
+        "locationId": "loc_form-responses-1_r34_0q99nvh",
+        "locationNameSnapshot": "Pelabuhan Sanur",
+        "unitKerjaSnapshot": "Kantor Kesyahbandaran dan Otoritas Pelabuhan Kelas I Benoa",
+        "schedule": {
+          "startDate": "",
+          "endDate": "",
+          "startTime": "",
+          "endTime": ""
+        },
+        "shiftPattern": "Tim A 06:00-12:00; Tim B 13:00-18:00",
+        "priority": "Sedang",
+        "status": "Draft",
+        "notes": "",
+        "team": {
+          "teamName": "Tim Pelabuhan Sanur",
+          "primaryPilotId": "loc_form-responses-1_r34_0q99nvh::pilot1",
+          "secondPilotId": null,
+          "vo1Id": "loc_form-responses-1_r34_0q99nvh::vo1",
+          "vo2Id": null,
+          "drones": [
+            {
+              "poolId": "loc_form-responses-1_r34_0q99nvh",
+              "typeLabel": "DJI Mavic 3",
+              "quantity": 1
+            }
+          ]
+        },
+        "teamTemplateId": "loc_form-responses-1_r34_0q99nvh::team",
+        "id": "plan_6b99fa85e1ed439c",
+        "createdAt": "2026-11-30T06:09:42.545Z",
+        "updatedAt": "2026-11-30T06:09:42.545Z",
+        "version": 1,
+        "history": [
+          {
+            "at": "2026-11-30T06:09:42.546Z",
             "action": "created",
             "detail": "Rencana dibuat"
           }
