@@ -1,11 +1,11 @@
 {
   "app": "drone-deployment-management-dashboard",
   "namespace": "drone_management_planning_v1",
-  "exportedAt": "2026-11-30T06:09:59.004Z",
+  "exportedAt": "2026-11-30T06:10:02.212Z",
   "data": {
     "version": 1,
     "createdAt": "2026-11-16T01:25:28.271Z",
-    "updatedAt": "2026-11-30T06:09:56.579Z",
+    "updatedAt": "2026-11-30T06:09:58.923Z",
     "deploymentPlans": [
       {
         "id": "plan_28686c4b29e14527",
@@ -2246,6 +2246,48 @@
         "history": [
           {
             "at": "2026-11-30T06:09:56.578Z",
+            "action": "created",
+            "detail": "Rencana dibuat"
+          }
+        ]
+      },
+      {
+        "name": "Penempatan Bandara Kalimarau",
+        "locationId": "loc_form-responses-1_r43_0zry01g",
+        "locationNameSnapshot": "Bandara Kalimarau",
+        "unitKerjaSnapshot": "Kepala Kantor Unit Penyelenggara Bandar Udara Kelas I Kalimarau",
+        "schedule": {
+          "startDate": "",
+          "endDate": "",
+          "startTime": "",
+          "endTime": ""
+        },
+        "shiftPattern": "Tim A 06:00 - 14:00; Tim B 14:00 - 20:00",
+        "priority": "Sedang",
+        "status": "Draft",
+        "notes": "",
+        "team": {
+          "teamName": "Tim Bandara Kalimarau",
+          "primaryPilotId": "loc_form-responses-1_r43_0zry01g::pilot1",
+          "secondPilotId": "loc_form-responses-1_r43_0zry01g::pilot2",
+          "vo1Id": null,
+          "vo2Id": null,
+          "drones": [
+            {
+              "poolId": "loc_form-responses-1_r43_0zry01g",
+              "typeLabel": "DJI 4 mini pro",
+              "quantity": 1
+            }
+          ]
+        },
+        "teamTemplateId": "loc_form-responses-1_r43_0zry01g::team",
+        "id": "plan_e0d0eeb6bdc3435e",
+        "createdAt": "2026-11-30T06:09:58.922Z",
+        "updatedAt": "2026-11-30T06:09:58.922Z",
+        "version": 1,
+        "history": [
+          {
+            "at": "2026-11-30T06:09:58.922Z",
             "action": "created",
             "detail": "Rencana dibuat"
           }
