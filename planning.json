@@ -1,11 +1,11 @@
 {
   "app": "drone-deployment-management-dashboard",
   "namespace": "drone_management_planning_v1",
-  "exportedAt": "2026-11-30T06:00:06.829Z",
+  "exportedAt": "2026-11-30T06:00:26.843Z",
   "data": {
     "version": 1,
     "createdAt": "2026-11-16T01:25:28.271Z",
-    "updatedAt": "2026-11-30T06:00:00.276Z",
+    "updatedAt": "2026-11-30T06:00:21.696Z",
     "deploymentPlans": [
       {
         "id": "plan_28686c4b29e14527",
@@ -536,6 +536,132 @@
         "history": [
           {
             "at": "2026-11-30T06:00:00.275Z",
+            "action": "created",
+            "detail": "Rencana dibuat"
+          }
+        ]
+      },
+      {
+        "name": "Penempatan Bandara Seko",
+        "locationId": "loc_form-responses-1_r61_1meukl8",
+        "locationNameSnapshot": "Bandara Seko",
+        "unitKerjaSnapshot": "Kepala Kantor IJnit Penyelenggara Bandar Udara Kelas Ill Seko",
+        "schedule": {
+          "startDate": "",
+          "endDate": "",
+          "startTime": "",
+          "endTime": ""
+        },
+        "shiftPattern": "Tim A 08:00-16:00",
+        "priority": "Sedang",
+        "status": "Draft",
+        "notes": "",
+        "team": {
+          "teamName": "Tim Bandara Seko",
+          "primaryPilotId": "loc_form-responses-1_r61_1meukl8::pilot1",
+          "secondPilotId": null,
+          "vo1Id": null,
+          "vo2Id": null,
+          "drones": [
+            {
+              "poolId": "loc_form-responses-1_r61_1meukl8",
+              "typeLabel": "DJI NEO",
+              "quantity": 1
+            }
+          ]
+        },
+        "teamTemplateId": "loc_form-responses-1_r61_1meukl8::team",
+        "id": "plan_90ffd365029540b8",
+        "createdAt": "2026-11-30T06:00:16.696Z",
+        "updatedAt": "2026-11-30T06:00:16.696Z",
+        "version": 1,
+        "history": [
+          {
+            "at": "2026-11-30T06:00:16.697Z",
+            "action": "created",
+            "detail": "Rencana dibuat"
+          }
+        ]
+      },
+      {
+        "name": "Penempatan Area Keberangkatan",
+        "locationId": "loc_form-responses-1_r60_1n6zj87",
+        "locationNameSnapshot": "Area Keberangkatan",
+        "unitKerjaSnapshot": "Kepala Kantor unit Penyelenggara Bandar Udara Kelas II Tebelian",
+        "schedule": {
+          "startDate": "",
+          "endDate": "",
+          "startTime": "",
+          "endTime": ""
+        },
+        "shiftPattern": "08.00-15.00",
+        "priority": "Sedang",
+        "status": "Draft",
+        "notes": "",
+        "team": {
+          "teamName": "Tim Area Keberangkatan; Area Kedatangan",
+          "primaryPilotId": "loc_form-responses-1_r60_1n6zj87::pilot1",
+          "secondPilotId": null,
+          "vo1Id": null,
+          "vo2Id": null,
+          "drones": [
+            {
+              "poolId": "loc_form-responses-1_r60_1n6zj87",
+              "typeLabel": "DJI Mavic Pro",
+              "quantity": 1
+            }
+          ]
+        },
+        "teamTemplateId": "loc_form-responses-1_r60_1n6zj87::team",
+        "id": "plan_438fd6f970fd416a",
+        "createdAt": "2026-11-30T06:00:19.093Z",
+        "updatedAt": "2026-11-30T06:00:19.093Z",
+        "version": 1,
+        "history": [
+          {
+            "at": "2026-11-30T06:00:19.093Z",
+            "action": "created",
+            "detail": "Rencana dibuat"
+          }
+        ]
+      },
+      {
+        "name": "Penempatan Posko Pantauan Simpang Gadog Puncak",
+        "locationId": "loc_form-responses-1_r59_00itxna",
+        "locationNameSnapshot": "Posko Pantauan Simpang Gadog Puncak",
+        "unitKerjaSnapshot": "Balai Pengelola Transportasi Darat Kelas I Jawa Barat",
+        "schedule": {
+          "startDate": "",
+          "endDate": "",
+          "startTime": "",
+          "endTime": ""
+        },
+        "shiftPattern": "Satu Tim",
+        "priority": "Sedang",
+        "status": "Draft",
+        "notes": "",
+        "team": {
+          "teamName": "Tim Posko Pantauan Simpang Gadog Puncak",
+          "primaryPilotId": "loc_form-responses-1_r59_00itxna::pilot1",
+          "secondPilotId": "loc_form-responses-1_r59_00itxna::pilot2",
+          "vo1Id": null,
+          "vo2Id": null,
+          "drones": [
+            {
+              "poolId": "loc_form-responses-1_r59_00itxna",
+              "typeLabel": "DJI Mavic 2 Pro",
+              "quantity": 1
+            }
+          ]
+        },
+        "teamTemplateId": "loc_form-responses-1_r59_00itxna::team",
+        "id": "plan_43ed5d7179e240b8",
+        "createdAt": "2026-11-30T06:00:21.695Z",
+        "updatedAt": "2026-11-30T06:00:21.695Z",
+        "version": 1,
+        "history": [
+          {
+            "at": "2026-11-30T06:00:21.695Z",
             "action": "created",
             "detail": "Rencana dibuat"
           }
