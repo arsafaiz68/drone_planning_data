@@ -1,11 +1,11 @@
 {
   "app": "drone-deployment-management-dashboard",
   "namespace": "drone_management_planning_v1",
-  "exportedAt": "2026-11-30T06:10:31.992Z",
+  "exportedAt": "2026-12-02T13:41:15.266Z",
   "data": {
     "version": 1,
     "createdAt": "2026-11-16T01:25:28.271Z",
-    "updatedAt": "2026-11-30T06:10:28.673Z",
+    "updatedAt": "2026-12-02T13:41:10.652Z",
     "deploymentPlans": [
       {
         "id": "plan_28686c4b29e14527",
@@ -340,7 +340,7 @@
       {
         "id": "plan_ae7f624c38004253",
         "name": "Penempatan Pelabuhan Soekarno",
-        "locationId": "loc_form-responses-1_r21_17lxke1",
+        "locationId": "loc_form-responses-1_r17_17lxke1",
         "locationNameSnapshot": "Pelabuhan Soekarno",
         "unitKerjaSnapshot": "Kantor Kesyahbandaran dan Otoritas Pelabuhan Utama Makassar",
         "schedule": {
@@ -355,19 +355,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Pelabuhan Soekarno",
-          "primaryPilotId": "loc_form-responses-1_r21_17lxke1::pilot1",
-          "secondPilotId": "loc_form-responses-1_r21_17lxke1::pilot2",
-          "vo1Id": "loc_form-responses-1_r21_17lxke1::vo1",
-          "vo2Id": "loc_form-responses-1_r21_17lxke1::vo2",
+          "primaryPilotId": "loc_form-responses-1_r17_17lxke1::pilot1",
+          "secondPilotId": "loc_form-responses-1_r17_17lxke1::pilot2",
+          "vo1Id": "loc_form-responses-1_r17_17lxke1::vo1",
+          "vo2Id": "loc_form-responses-1_r17_17lxke1::vo2",
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r21_17lxke1",
+              "poolId": "loc_form-responses-1_r17_17lxke1",
               "typeLabel": "DJI R3",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r21_17lxke1::team",
+        "teamTemplateId": "loc_form-responses-1_r17_17lxke1::team",
         "createdAt": "2026-11-27T16:56:15.764Z",
         "updatedAt": "2026-11-27T16:56:15.764Z",
         "version": 1,
@@ -628,7 +628,7 @@
       {
         "id": "plan_43ed5d7179e240b8",
         "name": "Penempatan Posko Pantauan Simpang Gadog Puncak",
-        "locationId": "loc_form-responses-1_r59_00itxna",
+        "locationId": "loc_form-responses-1_r55_00itxna",
         "locationNameSnapshot": "Posko Pantauan Simpang Gadog Puncak",
         "unitKerjaSnapshot": "Balai Pengelola Transportasi Darat Kelas I Jawa Barat",
         "schedule": {
@@ -643,19 +643,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Posko Pantauan Simpang Gadog Puncak",
-          "primaryPilotId": "loc_form-responses-1_r59_00itxna::pilot1",
-          "secondPilotId": "loc_form-responses-1_r59_00itxna::pilot2",
+          "primaryPilotId": "loc_form-responses-1_r55_00itxna::pilot1",
+          "secondPilotId": "loc_form-responses-1_r55_00itxna::pilot2",
           "vo1Id": null,
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r59_00itxna",
+              "poolId": "loc_form-responses-1_r55_00itxna",
               "typeLabel": "DJI Mavic 2 Pro",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r59_00itxna::team",
+        "teamTemplateId": "loc_form-responses-1_r55_00itxna::team",
         "createdAt": "2026-11-30T06:00:21.695Z",
         "updatedAt": "2026-11-30T06:00:21.695Z",
         "version": 1,
@@ -668,6 +668,7 @@
         ]
       },
       {
+        "id": "plan_9eacc31850264942",
         "name": "Penempatan Pelabuhan bulang linggi",
         "locationId": "loc_form-responses-1_r2_0yyj0se",
         "locationNameSnapshot": "Pelabuhan bulang linggi",
@@ -697,7 +698,6 @@
           ]
         },
         "teamTemplateId": "loc_form-responses-1_r2_0yyj0se::team",
-        "id": "plan_9eacc31850264942",
         "createdAt": "2026-11-30T06:08:00.949Z",
         "updatedAt": "2026-11-30T06:08:00.949Z",
         "version": 1,
@@ -710,6 +710,7 @@
         ]
       },
       {
+        "id": "plan_7bac3d3bfab446fe",
         "name": "Penempatan Pelabuhan Labuan Bajo",
         "locationId": "loc_form-responses-1_r3_0gnb945",
         "locationNameSnapshot": "Pelabuhan Labuan Bajo",
@@ -739,7 +740,6 @@
           ]
         },
         "teamTemplateId": "loc_form-responses-1_r3_0gnb945::team",
-        "id": "plan_7bac3d3bfab446fe",
         "createdAt": "2026-11-30T06:08:04.066Z",
         "updatedAt": "2026-11-30T06:08:04.066Z",
         "version": 1,
@@ -752,6 +752,7 @@
         ]
       },
       {
+        "id": "plan_98acb3e15cee4bf0",
         "name": "Penempatan Pelabuhan Bakauheni",
         "locationId": "loc_form-responses-1_r4_06m6fmk",
         "locationNameSnapshot": "Pelabuhan Bakauheni",
@@ -781,7 +782,6 @@
           ]
         },
         "teamTemplateId": "loc_form-responses-1_r4_06m6fmk::team",
-        "id": "plan_98acb3e15cee4bf0",
         "createdAt": "2026-11-30T06:08:06.423Z",
         "updatedAt": "2026-11-30T06:08:06.423Z",
         "version": 1,
@@ -794,6 +794,7 @@
         ]
       },
       {
+        "id": "plan_565beb52d6794887",
         "name": "Penempatan Pelabuhan Tanjung Perak",
         "locationId": "loc_form-responses-1_r5_09cwvqz",
         "locationNameSnapshot": "Pelabuhan Tanjung Perak",
@@ -823,7 +824,6 @@
           ]
         },
         "teamTemplateId": "loc_form-responses-1_r5_09cwvqz::team",
-        "id": "plan_565beb52d6794887",
         "createdAt": "2026-11-30T06:08:08.346Z",
         "updatedAt": "2026-11-30T06:08:08.346Z",
         "version": 1,
@@ -836,8 +836,9 @@
         ]
       },
       {
+        "id": "plan_b013a99a891a4664",
         "name": "Penempatan Pelabuhan Ketapang",
-        "locationId": "loc_form-responses-1_r6_012jd0s",
+        "locationId": "loc_form-responses-1_r4_012jd0s",
         "locationNameSnapshot": "Pelabuhan Ketapang",
         "unitKerjaSnapshot": "Balai Pengelola Transportasi Darat Kelas II Jawa Timur",
         "schedule": {
@@ -852,20 +853,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Pelabuhan Ketapang",
-          "primaryPilotId": "loc_form-responses-1_r6_012jd0s::pilot1",
-          "secondPilotId": "loc_form-responses-1_r6_012jd0s::pilot2",
-          "vo1Id": "loc_form-responses-1_r6_012jd0s::vo1",
+          "primaryPilotId": "loc_form-responses-1_r4_012jd0s::pilot1",
+          "secondPilotId": "loc_form-responses-1_r4_012jd0s::pilot2",
+          "vo1Id": "loc_form-responses-1_r4_012jd0s::vo1",
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r6_012jd0s",
+              "poolId": "loc_form-responses-1_r4_012jd0s",
               "typeLabel": "DJI AIR 3S",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r6_012jd0s::team",
-        "id": "plan_b013a99a891a4664",
+        "teamTemplateId": "loc_form-responses-1_r4_012jd0s::team",
         "createdAt": "2026-11-30T06:08:10.192Z",
         "updatedAt": "2026-11-30T06:08:10.192Z",
         "version": 1,
@@ -878,8 +878,9 @@
         ]
       },
       {
+        "id": "plan_a36d47ca3e534be3",
         "name": "Penempatan Surabaya Gubeng",
-        "locationId": "loc_form-responses-1_r7_1ieljmk",
+        "locationId": "loc_form-responses-1_r5_1ieljmk",
         "locationNameSnapshot": "Surabaya Gubeng",
         "unitKerjaSnapshot": "Balai Teknik Perkeretaapian Kelas I Surabaya",
         "schedule": {
@@ -894,20 +895,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Surabaya Gubeng",
-          "primaryPilotId": "loc_form-responses-1_r7_1ieljmk::pilot1",
+          "primaryPilotId": "loc_form-responses-1_r5_1ieljmk::pilot1",
           "secondPilotId": null,
           "vo1Id": null,
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r7_1ieljmk",
+              "poolId": "loc_form-responses-1_r5_1ieljmk",
               "typeLabel": "DJI Phantom 4",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r7_1ieljmk::team",
-        "id": "plan_a36d47ca3e534be3",
+        "teamTemplateId": "loc_form-responses-1_r5_1ieljmk::team",
         "createdAt": "2026-11-30T06:08:16.556Z",
         "updatedAt": "2026-11-30T06:08:16.556Z",
         "version": 1,
@@ -920,8 +920,9 @@
         ]
       },
       {
+        "id": "plan_bc79b59897104e5f",
         "name": "Penempatan Pelabuhan Balige",
-        "locationId": "loc_form-responses-1_r8_014yafe",
+        "locationId": "loc_form-responses-1_r6_014yafe",
         "locationNameSnapshot": "Pelabuhan Balige",
         "unitKerjaSnapshot": "Kantor Kesyahbandaran dan Otoritas Pelabuhan Penyeberangan Danau Toba",
         "schedule": {
@@ -936,20 +937,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Pelabuhan Balige,Pelabuhan Ajibata",
-          "primaryPilotId": "loc_form-responses-1_r8_014yafe::pilot1",
+          "primaryPilotId": "loc_form-responses-1_r6_014yafe::pilot1",
           "secondPilotId": null,
-          "vo1Id": "loc_form-responses-1_r8_014yafe::vo1",
+          "vo1Id": "loc_form-responses-1_r6_014yafe::vo1",
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r8_014yafe",
+              "poolId": "loc_form-responses-1_r6_014yafe",
               "typeLabel": "DJI Mavic 2",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r8_014yafe::team",
-        "id": "plan_bc79b59897104e5f",
+        "teamTemplateId": "loc_form-responses-1_r6_014yafe::team",
         "createdAt": "2026-11-30T06:08:20.725Z",
         "updatedAt": "2026-11-30T06:08:20.725Z",
         "version": 1,
@@ -962,8 +962,9 @@
         ]
       },
       {
+        "id": "plan_17080ee91aec4c2a",
         "name": "Penempatan Pelabuhan Tanjung Perak",
-        "locationId": "loc_form-responses-1_r9_1w2nwax",
+        "locationId": "loc_form-responses-1_r7_1w2nwax",
         "locationNameSnapshot": "Pelabuhan Tanjung Perak",
         "unitKerjaSnapshot": "Kantor Kesyahbandaran dan Otoritas Pelabuhan Utama Tanjung Perak",
         "schedule": {
@@ -984,14 +985,13 @@
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r9_1w2nwax",
+              "poolId": "loc_form-responses-1_r7_1w2nwax",
               "typeLabel": "DJI Phantom 4+ Pro V2",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r9_1w2nwax::team",
-        "id": "plan_17080ee91aec4c2a",
+        "teamTemplateId": "loc_form-responses-1_r7_1w2nwax::team",
         "createdAt": "2026-11-30T06:08:39.346Z",
         "updatedAt": "2026-11-30T06:08:39.346Z",
         "version": 1,
@@ -1004,8 +1004,9 @@
         ]
       },
       {
+        "id": "plan_9a068599118b4a6e",
         "name": "Penempatan Pelabuhan Umum Sorong",
-        "locationId": "loc_form-responses-1_r10_0kkodqx",
+        "locationId": "loc_form-responses-1_r8_0kkodqx",
         "locationNameSnapshot": "Pelabuhan Umum Sorong",
         "unitKerjaSnapshot": "Kantor Kesyahbandaran dan Otoritas Pelabuhan Kelas I Sorong",
         "schedule": {
@@ -1020,20 +1021,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Pelabuhan Umum Sorong",
-          "primaryPilotId": "loc_form-responses-1_r10_0kkodqx::pilot1",
-          "secondPilotId": "loc_form-responses-1_r10_0kkodqx::pilot2",
-          "vo1Id": "loc_form-responses-1_r10_0kkodqx::vo1",
-          "vo2Id": "loc_form-responses-1_r10_0kkodqx::vo2",
+          "primaryPilotId": "loc_form-responses-1_r8_0kkodqx::pilot1",
+          "secondPilotId": "loc_form-responses-1_r8_0kkodqx::pilot2",
+          "vo1Id": "loc_form-responses-1_r8_0kkodqx::vo1",
+          "vo2Id": "loc_form-responses-1_r8_0kkodqx::vo2",
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r10_0kkodqx",
+              "poolId": "loc_form-responses-1_r8_0kkodqx",
               "typeLabel": "DJI AIR 3",
               "quantity": 2
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r10_0kkodqx::team",
-        "id": "plan_9a068599118b4a6e",
+        "teamTemplateId": "loc_form-responses-1_r8_0kkodqx::team",
         "createdAt": "2026-11-30T06:08:42.006Z",
         "updatedAt": "2026-11-30T06:08:42.006Z",
         "version": 1,
@@ -1046,8 +1046,9 @@
         ]
       },
       {
+        "id": "plan_b3391cc8425b40c0",
         "name": "Penempatan Pelabuhan Belawan",
-        "locationId": "loc_form-responses-1_r13_1f3lp8n",
+        "locationId": "loc_form-responses-1_r9_1f3lp8n",
         "locationNameSnapshot": "Pelabuhan Belawan",
         "unitKerjaSnapshot": "Kantor Kesyahbandaran dan Otoritas Pelabuhan Utama Belawan",
         "schedule": {
@@ -1062,14 +1063,13 @@
         "notes": "",
         "team": {
           "teamName": "Tim Pelabuhan Belawan (baris 13)",
-          "primaryPilotId": "loc_form-responses-1_r13_1f3lp8n::pilot1",
-          "secondPilotId": "loc_form-responses-1_r13_1f3lp8n::pilot2",
+          "primaryPilotId": "loc_form-responses-1_r9_1f3lp8n::pilot1",
+          "secondPilotId": "loc_form-responses-1_r9_1f3lp8n::pilot2",
           "vo1Id": null,
           "vo2Id": null,
           "drones": []
         },
-        "teamTemplateId": "loc_form-responses-1_r13_1f3lp8n::team",
-        "id": "plan_b3391cc8425b40c0",
+        "teamTemplateId": "loc_form-responses-1_r9_1f3lp8n::team",
         "createdAt": "2026-11-30T06:08:44.963Z",
         "updatedAt": "2026-11-30T06:08:44.963Z",
         "version": 1,
@@ -1082,6 +1082,7 @@
         ]
       },
       {
+        "id": "plan_1a58520ed4cb4e53",
         "name": "Penempatan Pelabuhan Belawan",
         "locationId": "loc_form-responses-1_r12_0iiuzii",
         "locationNameSnapshot": "Pelabuhan Belawan",
@@ -1111,7 +1112,6 @@
           ]
         },
         "teamTemplateId": "loc_form-responses-1_r12_0iiuzii::team",
-        "id": "plan_1a58520ed4cb4e53",
         "createdAt": "2026-11-30T06:08:46.642Z",
         "updatedAt": "2026-11-30T06:08:46.642Z",
         "version": 1,
@@ -1124,6 +1124,7 @@
         ]
       },
       {
+        "id": "plan_8efa788654ed48df",
         "name": "Penempatan Pelabuhan ASDP Cab. Bakauheni",
         "locationId": "loc_form-responses-1_r11_16id9jb",
         "locationNameSnapshot": "Pelabuhan ASDP Cab. Bakauheni",
@@ -1153,7 +1154,6 @@
           ]
         },
         "teamTemplateId": "loc_form-responses-1_r11_16id9jb::team",
-        "id": "plan_8efa788654ed48df",
         "createdAt": "2026-11-30T06:08:48.457Z",
         "updatedAt": "2026-11-30T06:08:48.457Z",
         "version": 1,
@@ -1166,8 +1166,9 @@
         ]
       },
       {
+        "id": "plan_e05659e5ee0a4e62",
         "name": "Penempatan pelabuhan merak, ciwandan, bandar bakau jaya",
-        "locationId": "loc_form-responses-1_r14_0mm7ql1",
+        "locationId": "loc_form-responses-1_r10_0mm7ql1",
         "locationNameSnapshot": "pelabuhan merak, ciwandan, bandar bakau jaya",
         "unitKerjaSnapshot": "Kantor Kesyahbandaran dan Otoritas Pelabuhan Kelas I Banten",
         "schedule": {
@@ -1182,20 +1183,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim pelabuhan merak, ciwandan, bandar bakau jaya",
-          "primaryPilotId": "loc_form-responses-1_r14_0mm7ql1::pilot1",
-          "secondPilotId": "loc_form-responses-1_r14_0mm7ql1::pilot2",
-          "vo1Id": "loc_form-responses-1_r14_0mm7ql1::vo1",
-          "vo2Id": "loc_form-responses-1_r14_0mm7ql1::vo2",
+          "primaryPilotId": "loc_form-responses-1_r10_0mm7ql1::pilot1",
+          "secondPilotId": "loc_form-responses-1_r10_0mm7ql1::pilot2",
+          "vo1Id": "loc_form-responses-1_r10_0mm7ql1::vo1",
+          "vo2Id": "loc_form-responses-1_r10_0mm7ql1::vo2",
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r14_0mm7ql1",
+              "poolId": "loc_form-responses-1_r10_0mm7ql1",
               "typeLabel": "DJI MAVIC 4 PRO",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r14_0mm7ql1::team",
-        "id": "plan_e05659e5ee0a4e62",
+        "teamTemplateId": "loc_form-responses-1_r10_0mm7ql1::team",
         "createdAt": "2026-11-30T06:08:57.545Z",
         "updatedAt": "2026-11-30T06:08:57.545Z",
         "version": 1,
@@ -1208,8 +1208,9 @@
         ]
       },
       {
+        "id": "plan_e58abc3a4b624cbb",
         "name": "Penempatan TERMINAL TIPE A BIMOKU",
-        "locationId": "loc_form-responses-1_r15_04rt9wz",
+        "locationId": "loc_form-responses-1_r11_04rt9wz",
         "locationNameSnapshot": "TERMINAL TIPE A BIMOKU",
         "unitKerjaSnapshot": "Balai Pengelola Transportasi Darat Kelas II Nusa Tenggara Timur",
         "schedule": {
@@ -1224,20 +1225,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim TERMINAL TIPE A BIMOKU",
-          "primaryPilotId": "loc_form-responses-1_r15_04rt9wz::pilot1",
+          "primaryPilotId": "loc_form-responses-1_r11_04rt9wz::pilot1",
           "secondPilotId": null,
           "vo1Id": null,
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r15_04rt9wz",
+              "poolId": "loc_form-responses-1_r11_04rt9wz",
               "typeLabel": "DJI MINI 4 PRO",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r15_04rt9wz::team",
-        "id": "plan_e58abc3a4b624cbb",
+        "teamTemplateId": "loc_form-responses-1_r11_04rt9wz::team",
         "createdAt": "2026-11-30T06:09:02.431Z",
         "updatedAt": "2026-11-30T06:09:02.431Z",
         "version": 1,
@@ -1250,8 +1250,9 @@
         ]
       },
       {
+        "id": "plan_473b39a5ccd645b9",
         "name": "Penempatan Tol Cilegon Timur",
-        "locationId": "loc_form-responses-1_r16_0fnqkz9",
+        "locationId": "loc_form-responses-1_r12_0fnqkz9",
         "locationNameSnapshot": "Tol Cilegon Timur",
         "unitKerjaSnapshot": "Balai Pengelola Transportasi Darat Kelas II Banten",
         "schedule": {
@@ -1266,20 +1267,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Tol Cilegon Timur ; Jalan Persimpangan Gerem",
-          "primaryPilotId": "loc_form-responses-1_r16_0fnqkz9::pilot1",
-          "secondPilotId": "loc_form-responses-1_r16_0fnqkz9::pilot2",
+          "primaryPilotId": "loc_form-responses-1_r12_0fnqkz9::pilot1",
+          "secondPilotId": "loc_form-responses-1_r12_0fnqkz9::pilot2",
           "vo1Id": null,
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r16_0fnqkz9",
+              "poolId": "loc_form-responses-1_r12_0fnqkz9",
               "typeLabel": "DJI AIR 3S",
               "quantity": 3
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r16_0fnqkz9::team",
-        "id": "plan_473b39a5ccd645b9",
+        "teamTemplateId": "loc_form-responses-1_r12_0fnqkz9::team",
         "createdAt": "2026-11-30T06:09:04.268Z",
         "updatedAt": "2026-11-30T06:09:04.268Z",
         "version": 1,
@@ -1292,8 +1292,9 @@
         ]
       },
       {
+        "id": "plan_a84c08d6cf134c40",
         "name": "Penempatan PELABUHAN SAMUDERA BITUNG",
-        "locationId": "loc_form-responses-1_r19_1cq14pu",
+        "locationId": "loc_form-responses-1_r15_1cq14pu",
         "locationNameSnapshot": "PELABUHAN SAMUDERA BITUNG",
         "unitKerjaSnapshot": "Kantor Kesyahbandaran dan Otoritas Pelabuhan Kelas I Bitung",
         "schedule": {
@@ -1308,20 +1309,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim PELABUHAN SAMUDERA BITUNG , DERMAGA NUSANTARA , DERMAGA SAMUDERA",
-          "primaryPilotId": "loc_form-responses-1_r19_1cq14pu::pilot1",
+          "primaryPilotId": "loc_form-responses-1_r15_1cq14pu::pilot1",
           "secondPilotId": null,
           "vo1Id": null,
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r19_1cq14pu",
+              "poolId": "loc_form-responses-1_r15_1cq14pu",
               "typeLabel": "DJI MAVIC PRO ZOOM",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r19_1cq14pu::team",
-        "id": "plan_a84c08d6cf134c40",
+        "teamTemplateId": "loc_form-responses-1_r15_1cq14pu::team",
         "createdAt": "2026-11-30T06:09:06.382Z",
         "updatedAt": "2026-11-30T06:09:06.382Z",
         "version": 1,
@@ -1334,8 +1334,9 @@
         ]
       },
       {
+        "id": "plan_89b14b5b80974b36",
         "name": "Penempatan GT Purwomartani",
-        "locationId": "loc_form-responses-1_r18_0q513hk",
+        "locationId": "loc_form-responses-1_r14_0q513hk",
         "locationNameSnapshot": "GT Purwomartani",
         "unitKerjaSnapshot": "Balai Pengelola Transportasi Darat Kelas III D.I. Yogyakarta",
         "schedule": {
@@ -1350,20 +1351,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim GT Purwomartani",
-          "primaryPilotId": "loc_form-responses-1_r18_0q513hk::pilot1",
-          "secondPilotId": "loc_form-responses-1_r18_0q513hk::pilot2",
-          "vo1Id": "loc_form-responses-1_r18_0q513hk::vo1",
-          "vo2Id": "loc_form-responses-1_r18_0q513hk::vo2",
+          "primaryPilotId": "loc_form-responses-1_r14_0q513hk::pilot1",
+          "secondPilotId": "loc_form-responses-1_r14_0q513hk::pilot2",
+          "vo1Id": "loc_form-responses-1_r14_0q513hk::vo1",
+          "vo2Id": "loc_form-responses-1_r14_0q513hk::vo2",
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r18_0q513hk",
+              "poolId": "loc_form-responses-1_r14_0q513hk",
               "typeLabel": "DJI Air 3s",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r18_0q513hk::team",
-        "id": "plan_89b14b5b80974b36",
+        "teamTemplateId": "loc_form-responses-1_r14_0q513hk::team",
         "createdAt": "2026-11-30T06:09:08.013Z",
         "updatedAt": "2026-11-30T06:09:08.013Z",
         "version": 1,
@@ -1376,8 +1376,9 @@
         ]
       },
       {
+        "id": "plan_ff122064392d4be4",
         "name": "Penempatan Stasiun Bandung",
-        "locationId": "loc_form-responses-1_r17_0xq848q",
+        "locationId": "loc_form-responses-1_r13_0xq848q",
         "locationNameSnapshot": "Stasiun Bandung",
         "unitKerjaSnapshot": "Balai Teknik Perkeretaapian Kelas I Bandung",
         "schedule": {
@@ -1394,18 +1395,17 @@
           "teamName": "Tim Stasiun Bandung;Stasiun Kiaracondong;Stasiun Cirebon;Stasiun Cirebon Prujakan",
           "primaryPilotId": null,
           "secondPilotId": null,
-          "vo1Id": "loc_form-responses-1_r17_0xq848q::vo1",
-          "vo2Id": "loc_form-responses-1_r17_0xq848q::vo2",
+          "vo1Id": "loc_form-responses-1_r13_0xq848q::vo1",
+          "vo2Id": "loc_form-responses-1_r13_0xq848q::vo2",
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r17_0xq848q",
+              "poolId": "loc_form-responses-1_r13_0xq848q",
               "typeLabel": "DJI FPV Combo",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r17_0xq848q::team",
-        "id": "plan_ff122064392d4be4",
+        "teamTemplateId": "loc_form-responses-1_r13_0xq848q::team",
         "createdAt": "2026-11-30T06:09:10.045Z",
         "updatedAt": "2026-11-30T06:09:10.045Z",
         "version": 1,
@@ -1418,8 +1418,9 @@
         ]
       },
       {
+        "id": "plan_20e80b90a8ec4089",
         "name": "Penempatan Rest Area KM 57 Cikampek",
-        "locationId": "loc_form-responses-1_r20_1r609tm",
+        "locationId": "loc_form-responses-1_r16_1r609tm",
         "locationNameSnapshot": "Rest Area KM 57 Cikampek",
         "unitKerjaSnapshot": "Balai Pengujian Laik Jalan dan Sertifikasi Kendaraan Bermotor Bekasi",
         "schedule": {
@@ -1434,20 +1435,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Rest Area KM 57 Cikampek",
-          "primaryPilotId": "loc_form-responses-1_r20_1r609tm::pilot1",
-          "secondPilotId": "loc_form-responses-1_r20_1r609tm::pilot2",
-          "vo1Id": "loc_form-responses-1_r20_1r609tm::vo1",
+          "primaryPilotId": "loc_form-responses-1_r16_1r609tm::pilot1",
+          "secondPilotId": "loc_form-responses-1_r16_1r609tm::pilot2",
+          "vo1Id": "loc_form-responses-1_r16_1r609tm::vo1",
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r20_1r609tm",
+              "poolId": "loc_form-responses-1_r16_1r609tm",
               "typeLabel": "DJI Air 2 S",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r20_1r609tm::team",
-        "id": "plan_20e80b90a8ec4089",
+        "teamTemplateId": "loc_form-responses-1_r16_1r609tm::team",
         "createdAt": "2026-11-30T06:09:12.505Z",
         "updatedAt": "2026-11-30T06:09:12.505Z",
         "version": 1,
@@ -1460,6 +1460,7 @@
         ]
       },
       {
+        "id": "plan_f3202232a53446e6",
         "name": "Penempatan pelabuhan gilimanuk",
         "locationId": "loc_form-responses-1_r22_1n5jr9b",
         "locationNameSnapshot": "pelabuhan gilimanuk",
@@ -1489,7 +1490,6 @@
           ]
         },
         "teamTemplateId": "loc_form-responses-1_r22_1n5jr9b::team",
-        "id": "plan_f3202232a53446e6",
         "createdAt": "2026-11-30T06:09:18.197Z",
         "updatedAt": "2026-11-30T06:09:18.197Z",
         "version": 1,
@@ -1502,8 +1502,9 @@
         ]
       },
       {
+        "id": "plan_fba623b62ee54b6a",
         "name": "Penempatan Pelabuhan Yos Sudarso Ambon",
-        "locationId": "loc_form-responses-1_r23_0rzmjum",
+        "locationId": "loc_form-responses-1_r19_0rzmjum",
         "locationNameSnapshot": "Pelabuhan Yos Sudarso Ambon",
         "unitKerjaSnapshot": "Kantor Kesyahbandaran dan Otoritas Pelabuhan Kelas I Ambon",
         "schedule": {
@@ -1518,14 +1519,13 @@
         "notes": "",
         "team": {
           "teamName": "Tim Pelabuhan Yos Sudarso Ambon",
-          "primaryPilotId": "loc_form-responses-1_r23_0rzmjum::pilot1",
+          "primaryPilotId": "loc_form-responses-1_r19_0rzmjum::pilot1",
           "secondPilotId": null,
-          "vo1Id": "loc_form-responses-1_r23_0rzmjum::vo1",
-          "vo2Id": "loc_form-responses-1_r23_0rzmjum::vo2",
+          "vo1Id": "loc_form-responses-1_r19_0rzmjum::vo1",
+          "vo2Id": "loc_form-responses-1_r19_0rzmjum::vo2",
           "drones": []
         },
-        "teamTemplateId": "loc_form-responses-1_r23_0rzmjum::team",
-        "id": "plan_fba623b62ee54b6a",
+        "teamTemplateId": "loc_form-responses-1_r19_0rzmjum::team",
         "createdAt": "2026-11-30T06:09:20.688Z",
         "updatedAt": "2026-11-30T06:09:20.688Z",
         "version": 1,
@@ -1538,8 +1538,9 @@
         ]
       },
       {
+        "id": "plan_e4eb0ebabd264aeb",
         "name": "Penempatan REST AREA KM 20B RUAS TOL BAKAUHENI-TERBANGGI BESAR",
-        "locationId": "loc_form-responses-1_r24_004b7o7",
+        "locationId": "loc_form-responses-1_r20_004b7o7",
         "locationNameSnapshot": "REST AREA KM 20B RUAS TOL BAKAUHENI-TERBANGGI BESAR",
         "unitKerjaSnapshot": "Balai Pengelola Transportasi Darat Kelas II Lampung",
         "schedule": {
@@ -1554,20 +1555,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim REST AREA KM 20B RUAS TOL BAKAUHENI-TERBANGGI BESAR",
-          "primaryPilotId": "loc_form-responses-1_r24_004b7o7::pilot1",
-          "secondPilotId": "loc_form-responses-1_r24_004b7o7::pilot2",
+          "primaryPilotId": "loc_form-responses-1_r20_004b7o7::pilot1",
+          "secondPilotId": "loc_form-responses-1_r20_004b7o7::pilot2",
           "vo1Id": null,
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r24_004b7o7",
+              "poolId": "loc_form-responses-1_r20_004b7o7",
               "typeLabel": "DJI AIR 3S",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r24_004b7o7::team",
-        "id": "plan_e4eb0ebabd264aeb",
+        "teamTemplateId": "loc_form-responses-1_r20_004b7o7::team",
         "createdAt": "2026-11-30T06:09:22.265Z",
         "updatedAt": "2026-11-30T06:09:22.265Z",
         "version": 1,
@@ -1580,8 +1580,9 @@
         ]
       },
       {
+        "id": "plan_391a543279b0445e",
         "name": "Penempatan Pelabuhan Hunimua",
-        "locationId": "loc_form-responses-1_r25_1hf9z8t",
+        "locationId": "loc_form-responses-1_r21_1hf9z8t",
         "locationNameSnapshot": "Pelabuhan Hunimua",
         "unitKerjaSnapshot": "Balai Pengelola Transportasi Darat Kelas II Maluku",
         "schedule": {
@@ -1596,20 +1597,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Pelabuhan Hunimua, Pelabuhan Waipirit",
-          "primaryPilotId": "loc_form-responses-1_r25_1hf9z8t::pilot1",
-          "secondPilotId": "loc_form-responses-1_r25_1hf9z8t::pilot2",
+          "primaryPilotId": "loc_form-responses-1_r21_1hf9z8t::pilot1",
+          "secondPilotId": "loc_form-responses-1_r21_1hf9z8t::pilot2",
           "vo1Id": null,
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r25_1hf9z8t",
+              "poolId": "loc_form-responses-1_r21_1hf9z8t",
               "typeLabel": "DJI Air 3s",
               "quantity": 2
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r25_1hf9z8t::team",
-        "id": "plan_391a543279b0445e",
+        "teamTemplateId": "loc_form-responses-1_r21_1hf9z8t::team",
         "createdAt": "2026-11-30T06:09:24.315Z",
         "updatedAt": "2026-11-30T06:09:24.315Z",
         "version": 1,
@@ -1622,8 +1622,9 @@
         ]
       },
       {
+        "id": "plan_9801eb4c34884a4d",
         "name": "Penempatan Pelabuhan Tanjung Priok",
-        "locationId": "loc_form-responses-1_r28_06ecnoe",
+        "locationId": "loc_form-responses-1_r24_06ecnoe",
         "locationNameSnapshot": "Pelabuhan Tanjung Priok",
         "unitKerjaSnapshot": "Kantor Kesyahbandaran dan Otoritas Pelabuhan Utama Tanjung Priok",
         "schedule": {
@@ -1638,20 +1639,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Pelabuhan Tanjung Priok",
-          "primaryPilotId": "loc_form-responses-1_r28_06ecnoe::pilot1",
+          "primaryPilotId": "loc_form-responses-1_r24_06ecnoe::pilot1",
           "secondPilotId": null,
-          "vo1Id": "loc_form-responses-1_r28_06ecnoe::vo1",
-          "vo2Id": "loc_form-responses-1_r28_06ecnoe::vo2",
+          "vo1Id": "loc_form-responses-1_r24_06ecnoe::vo1",
+          "vo2Id": "loc_form-responses-1_r24_06ecnoe::vo2",
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r28_06ecnoe",
+              "poolId": "loc_form-responses-1_r24_06ecnoe",
               "typeLabel": "DJI Mavic",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r28_06ecnoe::team",
-        "id": "plan_9801eb4c34884a4d",
+        "teamTemplateId": "loc_form-responses-1_r24_06ecnoe::team",
         "createdAt": "2026-11-30T06:09:26.417Z",
         "updatedAt": "2026-11-30T06:09:26.417Z",
         "version": 1,
@@ -1664,8 +1664,9 @@
         ]
       },
       {
+        "id": "plan_7f24f674c93e46f5",
         "name": "Penempatan Pelabuhan Murhum Baubau",
-        "locationId": "loc_form-responses-1_r27_0sgumqo",
+        "locationId": "loc_form-responses-1_r23_0sgumqo",
         "locationNameSnapshot": "Pelabuhan Murhum Baubau",
         "unitKerjaSnapshot": "Kantor Kesyahbandaran dan Otoritas Pelabuhan Kelas II Baubau",
         "schedule": {
@@ -1680,20 +1681,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Pelabuhan Murhum Baubau",
-          "primaryPilotId": "loc_form-responses-1_r27_0sgumqo::pilot1",
-          "secondPilotId": "loc_form-responses-1_r27_0sgumqo::pilot2",
-          "vo1Id": "loc_form-responses-1_r27_0sgumqo::vo1",
+          "primaryPilotId": "loc_form-responses-1_r23_0sgumqo::pilot1",
+          "secondPilotId": "loc_form-responses-1_r23_0sgumqo::pilot2",
+          "vo1Id": "loc_form-responses-1_r23_0sgumqo::vo1",
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r27_0sgumqo",
+              "poolId": "loc_form-responses-1_r23_0sgumqo",
               "typeLabel": "DJI Phantom 4 Pro",
               "quantity": 2
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r27_0sgumqo::team",
-        "id": "plan_7f24f674c93e46f5",
+        "teamTemplateId": "loc_form-responses-1_r23_0sgumqo::team",
         "createdAt": "2026-11-30T06:09:28.056Z",
         "updatedAt": "2026-11-30T06:09:28.056Z",
         "version": 1,
@@ -1706,8 +1706,9 @@
         ]
       },
       {
+        "id": "plan_93d4054050d344a0",
         "name": "Penempatan Sekupang, Batam center, Punggur, Bintang 99 Persada Batu Ampar, Harbour Bay",
-        "locationId": "loc_form-responses-1_r26_1i3arqd",
+        "locationId": "loc_form-responses-1_r22_1i3arqd",
         "locationNameSnapshot": "Sekupang, Batam center, Punggur, Bintang 99 Persada Batu Ampar, Harbour Bay",
         "unitKerjaSnapshot": "Kantor Kesyahbandaran dan Otoritas Pelabuhan Khusus Batam",
         "schedule": {
@@ -1722,20 +1723,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Sekupang, Batam center, Punggur, Bintang 99 Persada Batu Ampar, Harbour Bay",
-          "primaryPilotId": "loc_form-responses-1_r26_1i3arqd::pilot1",
-          "secondPilotId": "loc_form-responses-1_r26_1i3arqd::pilot2",
-          "vo1Id": "loc_form-responses-1_r26_1i3arqd::vo1",
-          "vo2Id": "loc_form-responses-1_r26_1i3arqd::vo2",
+          "primaryPilotId": "loc_form-responses-1_r22_1i3arqd::pilot1",
+          "secondPilotId": "loc_form-responses-1_r22_1i3arqd::pilot2",
+          "vo1Id": "loc_form-responses-1_r22_1i3arqd::vo1",
+          "vo2Id": "loc_form-responses-1_r22_1i3arqd::vo2",
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r26_1i3arqd",
+              "poolId": "loc_form-responses-1_r22_1i3arqd",
               "typeLabel": "Dji AIR 3",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r26_1i3arqd::team",
-        "id": "plan_93d4054050d344a0",
+        "teamTemplateId": "loc_form-responses-1_r22_1i3arqd::team",
         "createdAt": "2026-11-30T06:09:30.692Z",
         "updatedAt": "2026-11-30T06:09:30.692Z",
         "version": 1,
@@ -1748,8 +1748,9 @@
         ]
       },
       {
+        "id": "plan_3e3ae54927654df8",
         "name": "Penempatan Pelabuhan ASDP Bakauheni",
-        "locationId": "loc_form-responses-1_r29_0zys98i",
+        "locationId": "loc_form-responses-1_r25_0zys98i",
         "locationNameSnapshot": "Pelabuhan ASDP Bakauheni",
         "unitKerjaSnapshot": "Kantor Kesyahbandaran dan Otoritas Pelabuhan Kelas IV Bakauheni",
         "schedule": {
@@ -1764,20 +1765,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Pelabuhan ASDP Bakauheni, Pelabuhan PT.BBJ",
-          "primaryPilotId": "loc_form-responses-1_r29_0zys98i::pilot1",
-          "secondPilotId": "loc_form-responses-1_r29_0zys98i::pilot2",
-          "vo1Id": "loc_form-responses-1_r29_0zys98i::vo1",
+          "primaryPilotId": "loc_form-responses-1_r25_0zys98i::pilot1",
+          "secondPilotId": "loc_form-responses-1_r25_0zys98i::pilot2",
+          "vo1Id": "loc_form-responses-1_r25_0zys98i::vo1",
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r29_0zys98i",
+              "poolId": "loc_form-responses-1_r25_0zys98i",
               "typeLabel": "Dji Air 2 pro",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r29_0zys98i::team",
-        "id": "plan_3e3ae54927654df8",
+        "teamTemplateId": "loc_form-responses-1_r25_0zys98i::team",
         "createdAt": "2026-11-30T06:09:34.526Z",
         "updatedAt": "2026-11-30T06:09:34.526Z",
         "version": 1,
@@ -1790,8 +1790,9 @@
         ]
       },
       {
+        "id": "plan_79244c6d43e64352",
         "name": "Penempatan Stasiun Medan",
-        "locationId": "loc_form-responses-1_r30_0nki1c7",
+        "locationId": "loc_form-responses-1_r26_0nki1c7",
         "locationNameSnapshot": "Stasiun Medan",
         "unitKerjaSnapshot": "Balai Teknik Perkeretaapian Kelas I Medan",
         "schedule": {
@@ -1806,20 +1807,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Stasiun Medan",
-          "primaryPilotId": "loc_form-responses-1_r30_0nki1c7::pilot1",
-          "secondPilotId": "loc_form-responses-1_r30_0nki1c7::pilot2",
-          "vo1Id": "loc_form-responses-1_r30_0nki1c7::vo1",
-          "vo2Id": "loc_form-responses-1_r30_0nki1c7::vo2",
+          "primaryPilotId": "loc_form-responses-1_r26_0nki1c7::pilot1",
+          "secondPilotId": "loc_form-responses-1_r26_0nki1c7::pilot2",
+          "vo1Id": "loc_form-responses-1_r26_0nki1c7::vo1",
+          "vo2Id": "loc_form-responses-1_r26_0nki1c7::vo2",
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r30_0nki1c7",
+              "poolId": "loc_form-responses-1_r26_0nki1c7",
               "typeLabel": "DJI Mini 4 Pro",
               "quantity": 2
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r30_0nki1c7::team",
-        "id": "plan_79244c6d43e64352",
+        "teamTemplateId": "loc_form-responses-1_r26_0nki1c7::team",
         "createdAt": "2026-11-30T06:09:37.422Z",
         "updatedAt": "2026-11-30T06:09:37.422Z",
         "version": 1,
@@ -1832,8 +1832,9 @@
         ]
       },
       {
+        "id": "plan_ae3a3b7054a746b2",
         "name": "Penempatan Terminal Tipe A. Amplas",
-        "locationId": "loc_form-responses-1_r31_0knixwd",
+        "locationId": "loc_form-responses-1_r27_0knixwd",
         "locationNameSnapshot": "Terminal Tipe A. Amplas",
         "unitKerjaSnapshot": "Balai Pengelola Transportasi Darat Kelas II Sumatera Utara",
         "schedule": {
@@ -1848,20 +1849,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Terminal Tipe A. Amplas",
-          "primaryPilotId": "loc_form-responses-1_r31_0knixwd::pilot1",
-          "secondPilotId": "loc_form-responses-1_r31_0knixwd::pilot2",
-          "vo1Id": "loc_form-responses-1_r31_0knixwd::vo1",
-          "vo2Id": "loc_form-responses-1_r31_0knixwd::vo2",
+          "primaryPilotId": "loc_form-responses-1_r27_0knixwd::pilot1",
+          "secondPilotId": "loc_form-responses-1_r27_0knixwd::pilot2",
+          "vo1Id": "loc_form-responses-1_r27_0knixwd::vo1",
+          "vo2Id": "loc_form-responses-1_r27_0knixwd::vo2",
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r31_0knixwd",
+              "poolId": "loc_form-responses-1_r27_0knixwd",
               "typeLabel": "DJI MAVIC 3 PRO",
               "quantity": 2
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r31_0knixwd::team",
-        "id": "plan_ae3a3b7054a746b2",
+        "teamTemplateId": "loc_form-responses-1_r27_0knixwd::team",
         "createdAt": "2026-11-30T06:09:39.785Z",
         "updatedAt": "2026-11-30T06:09:39.785Z",
         "version": 1,
@@ -1874,8 +1874,9 @@
         ]
       },
       {
+        "id": "plan_6b99fa85e1ed439c",
         "name": "Penempatan Pelabuhan Sanur",
-        "locationId": "loc_form-responses-1_r34_0q99nvh",
+        "locationId": "loc_form-responses-1_r30_0q99nvh",
         "locationNameSnapshot": "Pelabuhan Sanur",
         "unitKerjaSnapshot": "Kantor Kesyahbandaran dan Otoritas Pelabuhan Kelas I Benoa",
         "schedule": {
@@ -1890,20 +1891,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Pelabuhan Sanur",
-          "primaryPilotId": "loc_form-responses-1_r34_0q99nvh::pilot1",
+          "primaryPilotId": "loc_form-responses-1_r30_0q99nvh::pilot1",
           "secondPilotId": null,
-          "vo1Id": "loc_form-responses-1_r34_0q99nvh::vo1",
+          "vo1Id": "loc_form-responses-1_r30_0q99nvh::vo1",
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r34_0q99nvh",
+              "poolId": "loc_form-responses-1_r30_0q99nvh",
               "typeLabel": "DJI Mavic 3",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r34_0q99nvh::team",
-        "id": "plan_6b99fa85e1ed439c",
+        "teamTemplateId": "loc_form-responses-1_r30_0q99nvh::team",
         "createdAt": "2026-11-30T06:09:42.545Z",
         "updatedAt": "2026-11-30T06:09:42.545Z",
         "version": 1,
@@ -1916,8 +1916,9 @@
         ]
       },
       {
+        "id": "plan_cbde5458048845c4",
         "name": "Penempatan Terminal Mamboro",
-        "locationId": "loc_form-responses-1_r33_16ak8rh",
+        "locationId": "loc_form-responses-1_r29_16ak8rh",
         "locationNameSnapshot": "Terminal Mamboro",
         "unitKerjaSnapshot": "Balai Pengelola Transportasi Darat Kelas II Sulawesi Tengah",
         "schedule": {
@@ -1932,20 +1933,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Terminal Mamboro, Terminal Kasintuwu",
-          "primaryPilotId": "loc_form-responses-1_r33_16ak8rh::pilot1",
-          "secondPilotId": "loc_form-responses-1_r33_16ak8rh::pilot2",
+          "primaryPilotId": "loc_form-responses-1_r29_16ak8rh::pilot1",
+          "secondPilotId": "loc_form-responses-1_r29_16ak8rh::pilot2",
           "vo1Id": null,
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r33_16ak8rh",
+              "poolId": "loc_form-responses-1_r29_16ak8rh",
               "typeLabel": "DJI Air3s Combo Set",
               "quantity": 2
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r33_16ak8rh::team",
-        "id": "plan_cbde5458048845c4",
+        "teamTemplateId": "loc_form-responses-1_r29_16ak8rh::team",
         "createdAt": "2026-11-30T06:09:44.219Z",
         "updatedAt": "2026-11-30T06:09:44.219Z",
         "version": 1,
@@ -1958,8 +1958,9 @@
         ]
       },
       {
+        "id": "plan_7ae4c0dbe73d4120",
         "name": "Penempatan Terminal Tipe A Malalayang",
-        "locationId": "loc_form-responses-1_r32_1eo9edf",
+        "locationId": "loc_form-responses-1_r28_1eo9edf",
         "locationNameSnapshot": "Terminal Tipe A Malalayang",
         "unitKerjaSnapshot": "Balai Pengelola Transportasi Darat Kelas II Sulawesi Utara",
         "schedule": {
@@ -1974,20 +1975,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Terminal Tipe A Malalayang",
-          "primaryPilotId": "loc_form-responses-1_r32_1eo9edf::pilot1",
-          "secondPilotId": "loc_form-responses-1_r32_1eo9edf::pilot2",
-          "vo1Id": "loc_form-responses-1_r32_1eo9edf::vo1",
-          "vo2Id": "loc_form-responses-1_r32_1eo9edf::vo2",
+          "primaryPilotId": "loc_form-responses-1_r28_1eo9edf::pilot1",
+          "secondPilotId": "loc_form-responses-1_r28_1eo9edf::pilot2",
+          "vo1Id": "loc_form-responses-1_r28_1eo9edf::vo1",
+          "vo2Id": "loc_form-responses-1_r28_1eo9edf::vo2",
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r32_1eo9edf",
+              "poolId": "loc_form-responses-1_r28_1eo9edf",
               "typeLabel": "DJI Mini 4 Pro",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r32_1eo9edf::team",
-        "id": "plan_7ae4c0dbe73d4120",
+        "teamTemplateId": "loc_form-responses-1_r28_1eo9edf::team",
         "createdAt": "2026-11-30T06:09:46.191Z",
         "updatedAt": "2026-11-30T06:09:46.191Z",
         "version": 1,
@@ -2000,8 +2000,9 @@
         ]
       },
       {
+        "id": "plan_19abdb48f06a4731",
         "name": "Penempatan Stasiun Semarang Tawang",
-        "locationId": "loc_form-responses-1_r35_1tb9sha",
+        "locationId": "loc_form-responses-1_r31_1tb9sha",
         "locationNameSnapshot": "Stasiun Semarang Tawang",
         "unitKerjaSnapshot": "Balai Teknik Perkeretaapian Kelas I Semarang",
         "schedule": {
@@ -2016,20 +2017,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Stasiun Semarang Tawang;Stasiun Semarang Poncol;Stasiun tegal;Stasiun Pekalongan;Stasiun Purwokerto;Stasiun Kroya;StasiunKutoarjo;Stasiun Jogjakarta;Stasiun Lempuyangan;Stasiun Solo Balapan",
-          "primaryPilotId": "loc_form-responses-1_r35_1tb9sha::pilot1",
+          "primaryPilotId": "loc_form-responses-1_r31_1tb9sha::pilot1",
           "secondPilotId": null,
           "vo1Id": null,
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r35_1tb9sha",
+              "poolId": "loc_form-responses-1_r31_1tb9sha",
               "typeLabel": "DJI Mavic Air",
               "quantity": 3
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r35_1tb9sha::team",
-        "id": "plan_19abdb48f06a4731",
+        "teamTemplateId": "loc_form-responses-1_r31_1tb9sha::team",
         "createdAt": "2026-11-30T06:09:48.428Z",
         "updatedAt": "2026-11-30T06:09:48.428Z",
         "version": 1,
@@ -2042,8 +2042,9 @@
         ]
       },
       {
+        "id": "plan_a284ac7aa2c14227",
         "name": "Penempatan Terminal Tipe-A Puuwatu",
-        "locationId": "loc_form-responses-1_r36_0jifklr",
+        "locationId": "loc_form-responses-1_r32_0jifklr",
         "locationNameSnapshot": "Terminal Tipe-A Puuwatu",
         "unitKerjaSnapshot": "Kantor Kesyahbandaran dan Otoritas Pelabuhan Kelas II Kendari",
         "schedule": {
@@ -2058,20 +2059,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Terminal Tipe-A Puuwatu",
-          "primaryPilotId": "loc_form-responses-1_r36_0jifklr::pilot1",
-          "secondPilotId": "loc_form-responses-1_r36_0jifklr::pilot2",
+          "primaryPilotId": "loc_form-responses-1_r32_0jifklr::pilot1",
+          "secondPilotId": "loc_form-responses-1_r32_0jifklr::pilot2",
           "vo1Id": null,
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r36_0jifklr",
+              "poolId": "loc_form-responses-1_r32_0jifklr",
               "typeLabel": "DJI Air 3S",
               "quantity": 2
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r36_0jifklr::team",
-        "id": "plan_a284ac7aa2c14227",
+        "teamTemplateId": "loc_form-responses-1_r32_0jifklr::team",
         "createdAt": "2026-11-30T06:09:50.217Z",
         "updatedAt": "2026-11-30T06:09:50.217Z",
         "version": 1,
@@ -2084,8 +2084,9 @@
         ]
       },
       {
+        "id": "plan_07fe6a1c6b214b30",
         "name": "Penempatan Pelabuhan Sri Bintan Pura",
-        "locationId": "loc_form-responses-1_r37_149at4f",
+        "locationId": "loc_form-responses-1_r33_149at4f",
         "locationNameSnapshot": "Pelabuhan Sri Bintan Pura",
         "unitKerjaSnapshot": "Kantor Kesyahbandaran dan Otoritas Pelabuhan Kelas II Tanjung Pinang",
         "schedule": {
@@ -2100,20 +2101,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Pelabuhan Sri Bintan Pura",
-          "primaryPilotId": "loc_form-responses-1_r37_149at4f::pilot1",
+          "primaryPilotId": "loc_form-responses-1_r33_149at4f::pilot1",
           "secondPilotId": null,
-          "vo1Id": "loc_form-responses-1_r37_149at4f::vo1",
+          "vo1Id": "loc_form-responses-1_r33_149at4f::vo1",
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r37_149at4f",
+              "poolId": "loc_form-responses-1_r33_149at4f",
               "typeLabel": "DJI Mavic 2 Pro",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r37_149at4f::team",
-        "id": "plan_07fe6a1c6b214b30",
+        "teamTemplateId": "loc_form-responses-1_r33_149at4f::team",
         "createdAt": "2026-11-30T06:09:51.654Z",
         "updatedAt": "2026-11-30T06:09:51.654Z",
         "version": 1,
@@ -2126,8 +2126,9 @@
         ]
       },
       {
+        "id": "plan_68d56bbba7894a81",
         "name": "Penempatan CIKATAMA",
-        "locationId": "loc_form-responses-1_r40_1p9llf0",
+        "locationId": "loc_form-responses-1_r36_1p9llf0",
         "locationNameSnapshot": "CIKATAMA",
         "unitKerjaSnapshot": "Direktorat Angkutan Jalan",
         "schedule": {
@@ -2142,20 +2143,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim CIKATAMA",
-          "primaryPilotId": "loc_form-responses-1_r40_1p9llf0::pilot1",
+          "primaryPilotId": "loc_form-responses-1_r36_1p9llf0::pilot1",
           "secondPilotId": null,
           "vo1Id": null,
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r40_1p9llf0",
+              "poolId": "loc_form-responses-1_r36_1p9llf0",
               "typeLabel": "DJI Mavic 2 pro",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r40_1p9llf0::team",
-        "id": "plan_68d56bbba7894a81",
+        "teamTemplateId": "loc_form-responses-1_r36_1p9llf0::team",
         "createdAt": "2026-11-30T06:09:53.638Z",
         "updatedAt": "2026-11-30T06:09:53.638Z",
         "version": 1,
@@ -2168,8 +2168,9 @@
         ]
       },
       {
+        "id": "plan_114ea5cf8eba4e9b",
         "name": "Penempatan Terminal Tipe A Induk Lumpue",
-        "locationId": "loc_form-responses-1_r39_1x423w0",
+        "locationId": "loc_form-responses-1_r35_1x423w0",
         "locationNameSnapshot": "Terminal Tipe A Induk Lumpue",
         "unitKerjaSnapshot": "Balai Pengelola Transportasi Darat Kelas II Sulawesi Selatan",
         "schedule": {
@@ -2184,20 +2185,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Terminal Tipe A Induk Lumpue",
-          "primaryPilotId": "loc_form-responses-1_r39_1x423w0::pilot1",
-          "secondPilotId": "loc_form-responses-1_r39_1x423w0::pilot2",
-          "vo1Id": "loc_form-responses-1_r39_1x423w0::vo1",
+          "primaryPilotId": "loc_form-responses-1_r35_1x423w0::pilot1",
+          "secondPilotId": "loc_form-responses-1_r35_1x423w0::pilot2",
+          "vo1Id": "loc_form-responses-1_r35_1x423w0::vo1",
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r39_1x423w0",
+              "poolId": "loc_form-responses-1_r35_1x423w0",
               "typeLabel": "Dji mini 5 pro",
               "quantity": 2
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r39_1x423w0::team",
-        "id": "plan_114ea5cf8eba4e9b",
+        "teamTemplateId": "loc_form-responses-1_r35_1x423w0::team",
         "createdAt": "2026-11-30T06:09:55.166Z",
         "updatedAt": "2026-11-30T06:09:55.166Z",
         "version": 1,
@@ -2210,8 +2210,9 @@
         ]
       },
       {
+        "id": "plan_7505d6186f454eeb",
         "name": "Penempatan STASIUN KERTAPATI",
-        "locationId": "loc_form-responses-1_r38_1w66401",
+        "locationId": "loc_form-responses-1_r34_1w66401",
         "locationNameSnapshot": "STASIUN KERTAPATI",
         "unitKerjaSnapshot": "Balai Teknik Perkeretaapian Kelas II Palembang",
         "schedule": {
@@ -2226,20 +2227,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim STASIUN KERTAPATI",
-          "primaryPilotId": "loc_form-responses-1_r38_1w66401::pilot1",
+          "primaryPilotId": "loc_form-responses-1_r34_1w66401::pilot1",
           "secondPilotId": null,
           "vo1Id": null,
           "vo2Id": null,
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r38_1w66401",
+              "poolId": "loc_form-responses-1_r34_1w66401",
               "typeLabel": "DJI Mavic 3 Classic",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r38_1w66401::team",
-        "id": "plan_7505d6186f454eeb",
+        "teamTemplateId": "loc_form-responses-1_r34_1w66401::team",
         "createdAt": "2026-11-30T06:09:56.578Z",
         "updatedAt": "2026-11-30T06:09:56.578Z",
         "version": 1,
@@ -2252,6 +2252,7 @@
         ]
       },
       {
+        "id": "plan_e0d0eeb6bdc3435e",
         "name": "Penempatan Bandara Kalimarau",
         "locationId": "loc_form-responses-1_r43_0zry01g",
         "locationNameSnapshot": "Bandara Kalimarau",
@@ -2281,7 +2282,6 @@
           ]
         },
         "teamTemplateId": "loc_form-responses-1_r43_0zry01g::team",
-        "id": "plan_e0d0eeb6bdc3435e",
         "createdAt": "2026-11-30T06:09:58.922Z",
         "updatedAt": "2026-11-30T06:09:58.922Z",
         "version": 1,
@@ -2294,8 +2294,9 @@
         ]
       },
       {
+        "id": "plan_77f10b2effc342fe",
         "name": "Penempatan Stasiun Pasar Senen",
-        "locationId": "loc_form-responses-1_r42_18qtn63",
+        "locationId": "loc_form-responses-1_r38_18qtn63",
         "locationNameSnapshot": "Stasiun Pasar Senen",
         "unitKerjaSnapshot": "Balai Teknik Perkeretaapian Kelas I Jakarta",
         "schedule": {
@@ -2310,20 +2311,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Stasiun Pasar Senen",
-          "primaryPilotId": "loc_form-responses-1_r42_18qtn63::pilot1",
-          "secondPilotId": "loc_form-responses-1_r42_18qtn63::pilot2",
-          "vo1Id": "loc_form-responses-1_r42_18qtn63::vo1",
-          "vo2Id": "loc_form-responses-1_r42_18qtn63::vo2",
+          "primaryPilotId": "loc_form-responses-1_r38_18qtn63::pilot1",
+          "secondPilotId": "loc_form-responses-1_r38_18qtn63::pilot2",
+          "vo1Id": "loc_form-responses-1_r38_18qtn63::vo1",
+          "vo2Id": "loc_form-responses-1_r38_18qtn63::vo2",
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r42_18qtn63",
+              "poolId": "loc_form-responses-1_r38_18qtn63",
               "typeLabel": "DJI Mini 4 Pro",
               "quantity": 1
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r42_18qtn63::team",
-        "id": "plan_77f10b2effc342fe",
+        "teamTemplateId": "loc_form-responses-1_r38_18qtn63::team",
         "createdAt": "2026-11-30T06:10:00.781Z",
         "updatedAt": "2026-11-30T06:10:00.781Z",
         "version": 1,
@@ -2336,8 +2336,9 @@
         ]
       },
       {
+        "id": "plan_7855cf54b20c448b",
         "name": "Penempatan Cisarua Puncak",
-        "locationId": "loc_form-responses-1_r41_0va7p1l",
+        "locationId": "loc_form-responses-1_r37_0va7p1l",
         "locationNameSnapshot": "Cisarua Puncak",
         "unitKerjaSnapshot": "Direktorat Sarana Transportasi Jalan",
         "schedule": {
@@ -2352,20 +2353,19 @@
         "notes": "",
         "team": {
           "teamName": "Tim Cisarua Puncak ; Rest Area KM 62",
-          "primaryPilotId": "loc_form-responses-1_r41_0va7p1l::pilot1",
-          "secondPilotId": "loc_form-responses-1_r41_0va7p1l::pilot2",
-          "vo1Id": "loc_form-responses-1_r41_0va7p1l::vo1",
-          "vo2Id": "loc_form-responses-1_r41_0va7p1l::vo2",
+          "primaryPilotId": "loc_form-responses-1_r37_0va7p1l::pilot1",
+          "secondPilotId": "loc_form-responses-1_r37_0va7p1l::pilot2",
+          "vo1Id": "loc_form-responses-1_r37_0va7p1l::vo1",
+          "vo2Id": "loc_form-responses-1_r37_0va7p1l::vo2",
           "drones": [
             {
-              "poolId": "loc_form-responses-1_r41_0va7p1l",
+              "poolId": "loc_form-responses-1_r37_0va7p1l",
               "typeLabel": "DJI Air 3S 2 Unit ; 1 DJI X1 Lito",
               "quantity": 3
             }
           ]
         },
-        "teamTemplateId": "loc_form-responses-1_r41_0va7p1l::team",
-        "id": "plan_7855cf54b20c448b",
+        "teamTemplateId": "loc_form-responses-1_r37_0va7p1l::team",
         "createdAt": "2026-11-30T06:10:02.450Z",
         "updatedAt": "2026-11-30T06:10:02.450Z",
         "version": 1,
@@ -2378,6 +2378,7 @@
         ]
       },
       {
+        "id": "plan_66a892ff1bbd4dcd",
         "name": "Penempatan WIlayah Udara Bandara Sultan Muhammad Salahuddin",
         "locationId": "loc_form-responses-1_r44_1fdpj1e",
         "locationNameSnapshot": "WIlayah Udara Bandara Sultan Muhammad Salahuddin",
@@ -2407,7 +2408,6 @@
           ]
         },
         "teamTemplateId": "loc_form-responses-1_r44_1fdpj1e::team",
-        "id": "plan_66a892ff1bbd4dcd",
         "createdAt": "2026-11-30T06:10:05.077Z",
         "updatedAt": "2026-11-30T06:10:05.077Z",
         "version": 1,
@@ -2420,6 +2420,7 @@
         ]
       },
       {
+        "id": "plan_77498d0f1ec249d9",
         "name": "Penempatan Bandar Udara Kelas II Tambolaka",
         "locationId": "loc_form-responses-1_r45_1czhzbc",
         "locationNameSnapshot": "Bandar Udara Kelas II Tambolaka",
@@ -2449,7 +2450,6 @@
           ]
         },
         "teamTemplateId": "loc_form-responses-1_r45_1czhzbc::team",
-        "id": "plan_77498d0f1ec249d9",
         "createdAt": "2026-11-30T06:10:06.749Z",
         "updatedAt": "2026-11-30T06:10:06.749Z",
         "version": 1,
@@ -2462,6 +2462,7 @@
         ]
       },
       {
+        "id": "plan_d6af3681fafa4c3b",
         "name": "Penempatan Bandara Maratua",
         "locationId": "loc_form-responses-1_r46_1lviejc",
         "locationNameSnapshot": "Bandara Maratua",
@@ -2491,7 +2492,6 @@
           ]
         },
         "teamTemplateId": "loc_form-responses-1_r46_1lviejc::team",
-        "id": "plan_d6af3681fafa4c3b",
         "createdAt": "2026-11-30T06:10:08.232Z",
         "updatedAt": "2026-11-30T06:10:08.232Z",
         "version": 1,
@@ -2504,6 +2504,7 @@
         ]
       },
       {
+        "id": "plan_ba3de8fa13f142d8",
         "name": "Penempatan Gedung Terminal Bandara",
         "locationId": "loc_form-responses-1_r47_0n364fn",
         "locationNameSnapshot": "Gedung Terminal Bandara",
@@ -2533,7 +2534,6 @@
           ]
         },
         "teamTemplateId": "loc_form-responses-1_r47_0n364fn::team",
-        "id": "plan_ba3de8fa13f142d8",
         "createdAt": "2026-11-30T06:10:15.470Z",
         "updatedAt": "2026-11-30T06:10:15.470Z",
         "version": 1,
@@ -2546,6 +2546,7 @@
         ]
       },
       {
+        "id": "plan_9b079b785d70404f",
         "name": "Penempatan Terminal Bandara udara kelas II Kasiguncu poso",
         "locationId": "loc_form-responses-1_r53_1odqcw2",
         "locationNameSnapshot": "Terminal Bandara udara kelas II Kasiguncu poso",
@@ -2569,7 +2570,6 @@
           "drones": []
         },
         "teamTemplateId": "loc_form-responses-1_r53_1odqcw2::team",
-        "id": "plan_9b079b785d70404f",
         "createdAt": "2026-11-30T06:10:19.775Z",
         "updatedAt": "2026-11-30T06:10:19.775Z",
         "version": 1,
@@ -2582,6 +2582,7 @@
         ]
       },
       {
+        "id": "plan_3007bf714cdb47e4",
         "name": "Penempatan UPBU Kelas III TORAJA",
         "locationId": "loc_form-responses-1_r54_1gm6zto",
         "locationNameSnapshot": "UPBU Kelas III TORAJA",
@@ -2611,7 +2612,6 @@
           ]
         },
         "teamTemplateId": "loc_form-responses-1_r54_1gm6zto::team",
-        "id": "plan_3007bf714cdb47e4",
         "createdAt": "2026-11-30T06:10:21.721Z",
         "updatedAt": "2026-11-30T06:10:21.721Z",
         "version": 1,
@@ -2624,6 +2624,7 @@
         ]
       },
       {
+        "id": "plan_abf245d542a24e40",
         "name": "Penempatan Bandara Douw Aturure",
         "locationId": "loc_form-responses-1_r55_05z0peu",
         "locationNameSnapshot": "Bandara Douw Aturure",
@@ -2653,7 +2654,6 @@
           ]
         },
         "teamTemplateId": "loc_form-responses-1_r55_05z0peu::team",
-        "id": "plan_abf245d542a24e40",
         "createdAt": "2026-11-30T06:10:23.292Z",
         "updatedAt": "2026-11-30T06:10:23.292Z",
         "version": 1,
@@ -2666,6 +2666,7 @@
         ]
       },
       {
+        "id": "plan_b77b065cab264029",
         "name": "Penempatan Bandar Udara Depati Parbo",
         "locationId": "loc_form-responses-1_r58_1gddrxn",
         "locationNameSnapshot": "Bandar Udara Depati Parbo",
@@ -2695,7 +2696,6 @@
           ]
         },
         "teamTemplateId": "loc_form-responses-1_r58_1gddrxn::team",
-        "id": "plan_b77b065cab264029",
         "createdAt": "2026-11-30T06:10:25.299Z",
         "updatedAt": "2026-11-30T06:10:25.299Z",
         "version": 1,
@@ -2708,6 +2708,7 @@
         ]
       },
       {
+        "id": "plan_dbd3b5d681204598",
         "name": "Penempatan KANTOR UPBU KELAS III ILAGA",
         "locationId": "loc_form-responses-1_r57_0yqgyxh",
         "locationNameSnapshot": "KANTOR UPBU KELAS III ILAGA",
@@ -2731,7 +2732,6 @@
           "drones": []
         },
         "teamTemplateId": "loc_form-responses-1_r57_0yqgyxh::team",
-        "id": "plan_dbd3b5d681204598",
         "createdAt": "2026-11-30T06:10:26.895Z",
         "updatedAt": "2026-11-30T06:10:26.895Z",
         "version": 1,
@@ -2744,6 +2744,7 @@
         ]
       },
       {
+        "id": "plan_7cca2016bae6499e",
         "name": "Penempatan Bandar Udara Stevanus Rumbewas Serui",
         "locationId": "loc_form-responses-1_r56_14zz634",
         "locationNameSnapshot": "Bandar Udara Stevanus Rumbewas Serui",
@@ -2773,7 +2774,6 @@
           ]
         },
         "teamTemplateId": "loc_form-responses-1_r56_14zz634::team",
-        "id": "plan_7cca2016bae6499e",
         "createdAt": "2026-11-30T06:10:28.672Z",
         "updatedAt": "2026-11-30T06:10:28.672Z",
         "version": 1,
@@ -2884,21 +2884,21 @@
         "createdAt": "2026-11-21T18:39:57.351Z",
         "updatedAt": "2026-11-21T18:39:57.351Z"
       },
-      "loc_form-responses-1_r7_1ieljmk": {
+      "loc_form-responses-1_r5_1ieljmk": {
         "lat": -7.265326456242954,
         "lon": 112.75261480512437,
         "note": "",
         "createdAt": "2026-11-21T18:40:16.909Z",
         "updatedAt": "2026-11-21T18:40:16.909Z"
       },
-      "loc_form-responses-1_r8_014yafe": {
+      "loc_form-responses-1_r6_014yafe": {
         "lat": 2.6602799281632663,
         "lon": 98.93451089195833,
         "note": "",
         "createdAt": "2026-11-21T18:40:49.311Z",
         "updatedAt": "2026-11-21T18:40:49.311Z"
       },
-      "loc_form-responses-1_r10_0kkodqx": {
+      "loc_form-responses-1_r8_0kkodqx": {
         "lat": -0.8776070815709821,
         "lon": 131.2489455950396,
         "note": "",
@@ -2919,70 +2919,70 @@
         "createdAt": "2026-11-21T18:41:55.245Z",
         "updatedAt": "2026-11-21T18:41:55.245Z"
       },
-      "loc_form-responses-1_r13_1f3lp8n": {
+      "loc_form-responses-1_r9_1f3lp8n": {
         "lat": 3.7774447093591887,
         "lon": 98.68009720858603,
         "note": "",
         "createdAt": "2026-11-21T18:42:05.209Z",
         "updatedAt": "2026-11-21T18:42:05.209Z"
       },
-      "loc_form-responses-1_r14_0mm7ql1": {
+      "loc_form-responses-1_r10_0mm7ql1": {
         "lat": -5.923541247928919,
         "lon": 105.99613462197627,
         "note": "",
         "createdAt": "2026-11-21T18:42:38.896Z",
         "updatedAt": "2026-11-21T18:42:38.896Z"
       },
-      "loc_form-responses-1_r15_04rt9wz": {
+      "loc_form-responses-1_r11_04rt9wz": {
         "lat": -10.138997099544044,
         "lon": 123.67827174065202,
         "note": "",
         "createdAt": "2026-11-21T18:43:15.842Z",
         "updatedAt": "2026-11-21T18:43:15.842Z"
       },
-      "loc_form-responses-1_r16_0fnqkz9": {
+      "loc_form-responses-1_r12_0fnqkz9": {
         "lat": -6.0230263340193755,
         "lon": 106.08939050834425,
         "note": "",
         "createdAt": "2026-11-21T18:43:33.151Z",
         "updatedAt": "2026-11-21T18:43:33.151Z"
       },
-      "loc_form-responses-1_r17_0xq848q": {
+      "loc_form-responses-1_r13_0xq848q": {
         "lat": -6.925031098955146,
         "lon": 107.64637126033666,
         "note": "",
         "createdAt": "2026-11-21T18:43:50.959Z",
         "updatedAt": "2026-11-21T18:43:50.959Z"
       },
-      "loc_form-responses-1_r25_1hf9z8t": {
+      "loc_form-responses-1_r21_1hf9z8t": {
         "lat": -3.5099923673813267,
         "lon": 128.34540849655104,
         "note": "",
         "createdAt": "2026-11-21T18:44:10.795Z",
         "updatedAt": "2026-11-21T18:44:10.795Z"
       },
-      "loc_form-responses-1_r26_1i3arqd": {
+      "loc_form-responses-1_r22_1i3arqd": {
         "lat": 1.1241535478152522,
         "lon": 103.92681499661096,
         "note": "",
         "createdAt": "2026-11-21T18:44:28.044Z",
         "updatedAt": "2026-11-21T18:44:28.044Z"
       },
-      "loc_form-responses-1_r34_0q99nvh": {
+      "loc_form-responses-1_r30_0q99nvh": {
         "lat": -8.705857851461966,
         "lon": 115.26050856795776,
         "note": "",
         "createdAt": "2026-11-21T18:44:42.926Z",
         "updatedAt": "2026-11-21T18:44:42.926Z"
       },
-      "loc_form-responses-1_r35_1tb9sha": {
+      "loc_form-responses-1_r31_1tb9sha": {
         "lat": -6.964219829414853,
         "lon": 110.42824140967717,
         "note": "",
         "createdAt": "2026-11-21T18:45:08.011Z",
         "updatedAt": "2026-11-21T18:45:08.011Z"
       },
-      "loc_form-responses-1_r36_0jifklr": {
+      "loc_form-responses-1_r32_0jifklr": {
         "lat": -3.967750962182296,
         "lon": 122.45876955841048,
         "note": "",
@@ -2996,7 +2996,7 @@
         "createdAt": "2026-11-27T02:47:36.920Z",
         "updatedAt": "2026-11-27T02:47:36.920Z"
       },
-      "loc_form-responses-1_r8_014yafe-p2": {
+      "loc_form-responses-1_r6_014yafe-p2": {
         "lat": 2.659423,
         "lon": 98.934341,
         "note": "Deteksi otomatis OSM Nominatim (disetujui): Pelabuhan Ajibata, Pardamean Ajibata, Sumatera Utara, Indonesia",
@@ -3010,77 +3010,77 @@
         "createdAt": "2026-11-27T02:47:40.197Z",
         "updatedAt": "2026-11-27T02:47:40.197Z"
       },
-      "loc_form-responses-1_r17_0xq848q-p2": {
+      "loc_form-responses-1_r13_0xq848q-p2": {
         "lat": -6.92475,
         "lon": 107.646277,
         "note": "Deteksi otomatis OSM Nominatim (disetujui): Kiaracondong, Jalan H. Ibrahim Adjie, Kebonjayanti, Kiaracondong, Kota Bandung, Jawa Barat, 40283, Indonesia",
         "createdAt": "2026-11-27T03:49:01.587Z",
         "updatedAt": "2026-11-27T03:49:01.587Z"
       },
-      "loc_form-responses-1_r17_0xq848q-p3": {
+      "loc_form-responses-1_r13_0xq848q-p3": {
         "lat": -6.705355,
         "lon": 108.55535,
         "note": "Deteksi otomatis OSM Nominatim (disetujui): Cirebon, Jalan Tanda Barat, Kebonbaru, Kejaksan, Cirebon, Jawa Barat, 45124, Indonesia",
         "createdAt": "2026-11-27T03:49:04.373Z",
         "updatedAt": "2026-11-27T03:49:04.373Z"
       },
-      "loc_form-responses-1_r17_0xq848q-p4": {
+      "loc_form-responses-1_r13_0xq848q-p4": {
         "lat": -6.719417,
         "lon": 108.558464,
         "note": "Deteksi otomatis OSM Nominatim (disetujui): Cirebon Prujakan, Jalan Nyi Mas Gandasari, Pekalangan, Pekalipan, Cirebon, Jawa Barat, 45118, Indonesia",
         "createdAt": "2026-11-27T03:49:06.451Z",
         "updatedAt": "2026-11-27T03:49:06.451Z"
       },
-      "loc_form-responses-1_r25_1hf9z8t-p2": {
+      "loc_form-responses-1_r21_1hf9z8t-p2": {
         "lat": -3.335517,
         "lon": 128.34234,
         "note": "Deteksi otomatis OSM Nominatim (disetujui): Pelabuhan Penyeberangan Waipirit, Seram Bagian Barat, Maluku, Indonesia",
         "createdAt": "2026-11-27T03:50:00.136Z",
         "updatedAt": "2026-11-27T03:50:00.136Z"
       },
-      "loc_form-responses-1_r35_1tb9sha-p2": {
+      "loc_form-responses-1_r31_1tb9sha-p2": {
         "lat": -6.973006,
         "lon": 110.414755,
         "note": "Deteksi otomatis OSM Nominatim (disetujui): Stasiun Semarang Poncol, Jalan Imam Bonjol, RW 01, Purwosari, Semarang Utara, Kota Semarang, Jawa Tengah, 50133, Indonesia",
         "createdAt": "2026-11-27T03:50:02.514Z",
         "updatedAt": "2026-11-27T03:50:02.514Z"
       },
-      "loc_form-responses-1_r35_1tb9sha-p3": {
+      "loc_form-responses-1_r31_1tb9sha-p3": {
         "lat": -6.867313,
         "lon": 109.14275,
         "note": "Deteksi otomatis OSM Nominatim (disetujui): Tegal, Jalan Kolonel Sudiarto, Mintaragen, Tegal, Jawa Tengah, 52131, Indonesia",
         "createdAt": "2026-11-27T03:50:04.550Z",
         "updatedAt": "2026-11-27T03:50:04.550Z"
       },
-      "loc_form-responses-1_r35_1tb9sha-p4": {
+      "loc_form-responses-1_r31_1tb9sha-p4": {
         "lat": -6.889603,
         "lon": 109.664468,
         "note": "Deteksi otomatis OSM Nominatim (disetujui): Stasiun Pekalongan, Jalan Gajah Mada, Bendan, Pekalongan, Jawa Tengah, 51118, Indonesia",
         "createdAt": "2026-11-27T03:50:07.203Z",
         "updatedAt": "2026-11-27T03:50:07.203Z"
       },
-      "loc_form-responses-1_r35_1tb9sha-p5": {
+      "loc_form-responses-1_r31_1tb9sha-p5": {
         "lat": -7.419465,
         "lon": 109.221842,
         "note": "Deteksi otomatis OSM Nominatim (disetujui): Purwokerto, Jalan Pemuda, Bantarsoka, Banyumas, Jawa Tengah, 53133, Indonesia",
         "createdAt": "2026-11-27T03:50:10.814Z",
         "updatedAt": "2026-11-27T03:50:10.814Z"
       },
-      "loc_form-responses-1_r35_1tb9sha-p6": {
+      "loc_form-responses-1_r31_1tb9sha-p6": {
         "lat": -7.630225,
         "lon": 109.25375,
         "note": "Deteksi otomatis OSM Nominatim (disetujui): Stasiun Kroya, Jalan Stasiun, Kroya, Cilacap, Jawa Tengah, 53282, Indonesia",
         "createdAt": "2026-11-27T03:50:19.574Z",
         "updatedAt": "2026-11-27T03:50:19.574Z"
       },
-      "loc_form-responses-1_r35_1tb9sha-p9": {
+      "loc_form-responses-1_r31_1tb9sha-p9": {
         "lat": -7.790277,
         "lon": 110.375413,
         "note": "Deteksi otomatis OSM Nominatim (disetujui): Stasiun Lempuyangan, Jalan Lempuyangan, Bausasran, Danurejan, Kota Yogyakarta, Depok, Daerah Istimewa Yogyakarta, 55225, Indonesia",
         "createdAt": "2026-11-27T03:50:43.489Z",
         "updatedAt": "2026-11-27T03:50:43.489Z"
       },
-      "loc_form-responses-1_r35_1tb9sha-p10": {
+      "loc_form-responses-1_r31_1tb9sha-p10": {
         "lat": -7.557066,
         "lon": 110.821302,
         "note": "Deteksi otomatis OSM Nominatim (disetujui): Stasiun Solo Balapan, JPO Tirtonadi - Balapan, Kestalan, Surakarta, Jawa Tengah, 57132, Indonesia",
@@ -3101,7 +3101,7 @@
         "createdAt": "2026-11-27T03:51:23.611Z",
         "updatedAt": "2026-11-27T03:51:23.611Z"
       },
-      "loc_form-responses-1_r42_18qtn63": {
+      "loc_form-responses-1_r38_18qtn63": {
         "lat": -6.174632,
         "lon": 106.844222,
         "note": "Dipilih pada peta",
@@ -3111,7 +3111,7 @@
     },
     "localNotes": {},
     "userPreferences": {
-      "apiUrlOverride": "https://script.google.com/macros/s/AKfycbx4RJG1CaMqrjsSsXkj17ysfOKudsSw0C_mZR_jrEjXz-ORzJo0dWmT5JyCaeNUOQ4/exec",
+      "apiUrlOverride": "",
       "sheetNames": "",
       "basemap": "osm",
       "useLotTextCoordinates": true,
